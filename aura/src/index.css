@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'BebasNeue';
+  src: url('/fonts/BebasNeue-Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'LemonMilk';
+  src: url('/fonts/LEMONMILK-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'LemonMilk';
+  src: url('/fonts/LEMONMILK-BoldItalic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+@theme {
+  --font-family-bebas: 'BebasNeue', sans-serif;
+  --font-family-lemon: 'LemonMilk', sans-serif;
+}
+
+/* Custom font utility classes */
+.font-bebas {
+  font-family: 'BebasNeue', sans-serif;
+}
+
+.font-lemon {
+  font-family: 'LemonMilk', sans-serif;
+}
+
